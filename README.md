@@ -1,8 +1,15 @@
-Project: CORRELATION ANALYSIS IN PYTHON
+# Project: 
 
-Goal: This project consisted  analyzing the Correlatin between different variables in order to better understand eir relationship and interactions within amovie dataset 
+CORRELATION ANALYSIS IN PYTHON
 
-stack: Python, Pandas, Numpy, Seaborn, Jupiter Notebook
+# Goal: 
 
-Data Source: 
+This project consisted  analyzing the Correlatin between different variables in order to better understand eir relationship and interactions within amovie dataset 
+
+# stack: 
+
+Python, Pandas, Numpy, Seaborn, Jupiter Notebook
+
+# Data Source: 
+
 The Data use to this project can be download from kaggle : https://www.kaggle.com/datasets/danielgrijalvas/movies
